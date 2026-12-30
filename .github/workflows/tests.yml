@@ -1,0 +1,72 @@
+# Unit + integration tests per operating system. These need system fonts (the GUI oracle tests compare pixels) and, on Linux,
+# an X server (Xvfb). There is no sound hardware on hosted runners: audio tests use the software / ALSA `null` back-ends.
+#
+# STATUS (CP08bp): every platform blocks (`experimental: false`). Before, all three were `experimental: true`, so a failing
+# job still gave a green "Tests" run; that hid failures (a run whose jobs never started showed as success). The font-dependent
+# pixel oracles stay a separate informational step on Windows / macOS (see docs/CI.md).
+name: Tests
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  RUST_BACKTRACE: "1"
+
+jobs:
+  test:
+    name: Test (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "Linux x86_64 (Xvfb)", os: ubuntu-latest,  experimental: false }
+          - { name: "Windows x64",         os: windows-latest, experimental: false }
+          - { name: "macOS ARM64",         os: macos-latest,       experimental: false }
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "11.0"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust toolchain
+        shell: bash
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+      - name: "Linux: X server, ALSA runtime, fonts"
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb libasound2t64 fonts-dejavu-core fonts-inter
+          fc-list | grep -i -E "inter|dejavu" | head
+      - name: Cache build output
+        uses: actions/cache@v4
+        with:
+          path: target
+          key: test-${{ runner.os }}-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}
+          restore-keys: test-${{ runner.os }}-${{ hashFiles('Cargo.lock') }}-
+      - name: cargo test (Linux, under Xvfb)
+        if: runner.os == 'Linux'
+        run: xvfb-run -a -s "-screen 0 1600x1000x24" cargo test --workspace --locked --no-fail-fast
+      # A test that compares with a capture of the original (its text widths) is
+      # run separately and reported, but does not block the rest. Inter itself is
+      # embedded in the program since ADR-0019.
+      - name: "cargo test (Windows / macOS, without font-dependent oracles)"
+        if: runner.os != 'Linux'
+        run: cargo test --workspace --locked --no-fail-fast -- --skip match_original --skip matches_original
+      - name: "cargo test (Windows / macOS, font-dependent pixel oracles - informational)"
+        if: runner.os != 'Linux'
+        continue-on-error: true
+        run: cargo test -p yamaar-gui-tests --locked --no-fail-fast -- match_original matches_original

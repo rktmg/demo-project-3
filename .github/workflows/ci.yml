@@ -1,0 +1,109 @@
+# CI gates that need no display, no sound hardware and no fonts: formatting, Clippy, and COMPILATION on all four targets.
+# Runtime GUI checks live in gui-runtime.yml; unit / integration tests in tests.yml.
+# STATUS: written but NEVER RUN on GitHub (no access from the author's environment). The first run will show what needs fixing —
+# above all the first-ever native compile of the Windows and macOS back-ends (win32.rs, cocoa.rs, winmm.rs, coreaudio.rs).
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  RUST_BACKTRACE: "1"
+
+jobs:
+  lint:
+    name: Format + Clippy (Linux)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust toolchain
+        run: rustup toolchain install stable --profile minimal --component rustfmt --component clippy && rustup default stable
+      - name: cargo fmt --check
+        run: cargo fmt --all -- --check
+      - name: cargo clippy (whole workspace)
+        run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - name: cargo clippy (Windows / macOS back-ends, type-checked on Linux)
+        run: cargo clippy -p yamaar-window -p yamaar-audio-io -p yamaar-midi-io --features check-foreign-backends --locked -- -D warnings
+
+  foreign-typecheck:
+    name: Type-check Windows + macOS back-ends (Linux host)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      # Safety net only. It proves signatures, NOT that the back-ends compile, link or run on those systems.
+      - run: cargo check -p yamaar-window -p yamaar-audio-io -p yamaar-midi-io --features check-foreign-backends --locked
+
+  compile:
+    name: Build (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "Linux x86_64",           os: ubuntu-latest,  target: x86_64-unknown-linux-gnu }
+          - { name: "Windows x64",            os: windows-latest, target: x86_64-pc-windows-msvc }
+          - { name: "macOS ARM64",            os: macos-latest,       target: aarch64-apple-darwin }
+          # Intel Mac: cross-compiled on the Apple-silicon runner so the job does not depend on an Intel runner label
+          # (Intel macOS hosted runners are being phased out). Compile only; it is not run here.
+          - { name: "macOS Intel x86_64",     os: macos-latest,       target: x86_64-apple-darwin }
+    env:
+      # Pin the minimum macOS; checked below with otool. Never raised silently.
+      MACOSX_DEPLOYMENT_TARGET: "11.0"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust toolchain + target
+        shell: bash
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+          rustup target add ${{ matrix.target }}
+          rustc --version --verbose
+      - name: Cache build output
+        uses: actions/cache@v4
+        with:
+          path: target
+          key: build-${{ matrix.target }}-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}
+          restore-keys: build-${{ matrix.target }}-${{ hashFiles('Cargo.lock') }}-
+      - name: Build all binaries (release)
+        run: cargo build --workspace --release --locked --target ${{ matrix.target }}
+      - name: Compile every test (no run)
+        run: cargo test --workspace --no-run --locked --target ${{ matrix.target }}
+      - name: Check the macOS minimum version (must be 11.0)
+        if: runner.os == 'macOS'
+        run: |
+          for b in yamaar yamaar-gui; do
+            echo "== $b"
+            otool -l target/${{ matrix.target }}/release/$b | grep -A4 LC_BUILD_VERSION
+            otool -l target/${{ matrix.target }}/release/$b | grep -E "minos 11\.0" || { echo "minos is not 11.0"; exit 1; }
+          done
+      - name: List system libraries the binaries link (Linux / macOS)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          for b in yamaar yamaar-gui; do
+            echo "== $b"
+            if [ "$RUNNER_OS" = "Linux" ]; then ldd target/${{ matrix.target }}/release/$b; else otool -L target/${{ matrix.target }}/release/$b; fi
+          done
+      - name: Upload binaries
+        uses: actions/upload-artifact@v4
+        with:
+          name: yamaar-${{ matrix.target }}
+          path: |
+            target/${{ matrix.target }}/release/yamaar
+            target/${{ matrix.target }}/release/yamaar-gui
+            target/${{ matrix.target }}/release/yamaar.exe
+            target/${{ matrix.target }}/release/yamaar-gui.exe
+          if-no-files-found: error

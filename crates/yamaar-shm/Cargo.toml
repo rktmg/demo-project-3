@@ -1,0 +1,17 @@
+[package]
+name = "yamaar-shm"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# CP09f: shared memory between the application and the plug-in audio worker. No dependencies. The ONLY unsafe code is
+# `src/map_unix.rs` and `src/map_windows.rs` (system calls through our own declarations, no libc crate); `src/link.rs` (the fixed memory
+# layout) is safe code over the bounds-checked API of `map.rs`. Linux, macOS and Windows.
+[lints.rust]
+unsafe_code = "deny"
+[lints.clippy]
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+missing_transmute_annotations = "allow"

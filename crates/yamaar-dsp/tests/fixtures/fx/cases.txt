@@ -1,0 +1,14 @@
+# name kind(1=eq 2=comp 3=reverb 4=delay) bpm block  params (normalised; "d" = default for all)
+eq_default 1 120 480 d
+eq_boost 1 120 480 0.2 0.9 0.5 0.45 0.8 0.3 0.6 0.15 0.6 0.8 0.85 0.4 0.6
+eq_cut 1 120 1000 0.3 0.1 0.4 0.5 0.2 0.7 0.55 0.05 0.5 0.9 0.3 0.6 0.4
+comp_default 2 120 480 d
+comp_hard 2 120 480 0.3 0.9 0.05 0.3 0.2 0.0
+comp_soft 2 120 1000 0.6 0.4 0.5 0.7 0.5 1.0
+verb_default 3 120 480 d
+verb_big 3 120 1000 0.95 0.2 0.6 0.4 1.0
+verb_small 3 120 333 0.1 0.9 0.3 0.7 0.3
+delay_default 4 120 480 d
+delay_free 4 120 480 0.5 0.6 0.5 0.5 0.0 0.5 0.7
+delay_sync 4 90 1000 0.5 0.5 0.4 0.6 1.0 0.5 0.5
+delay_sync_triplet 4 133 480 0.5 0.7 0.5 0.5 1.0 0.25 0.2

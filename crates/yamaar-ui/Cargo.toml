@@ -1,0 +1,21 @@
+[package]
+name = "yamaar-ui"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# Lets the layout tests ask where every icon was painted (`glyphs::trace`). Not part of the application.
+layout-trace = []
+
+[dependencies]
+yamaar-core = { path = "../yamaar-core" }
+yamaar-gfx = { path = "../yamaar-gfx" }
+yamaar-fxparams = { path = "../yamaar-fxparams" }
+yamaar-model = { path = "../yamaar-model" }
+yamaar-edit = { path = "../yamaar-edit" }
+yamaar-midi = { path = "../yamaar-midi" }

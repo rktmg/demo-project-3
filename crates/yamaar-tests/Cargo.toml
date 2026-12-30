@@ -1,0 +1,30 @@
+[package]
+name = "yamaar-tests"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# Test crate only: the counting allocator in tests/realtime_safety.rs needs `unsafe impl GlobalAlloc`.
+# No production crate may do this (they inherit `unsafe_code = forbid` from the workspace).
+[lints.rust]
+unsafe_code = "allow"
+[lints.clippy]
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+missing_transmute_annotations = "allow"
+
+[dependencies]
+yamaar-core = { path = "../yamaar-core" }
+yamaar-model = { path = "../yamaar-model" }
+yamaar-project = { path = "../yamaar-project" }
+yamaar-dsp = { path = "../yamaar-dsp" }
+yamaar-engine = { path = "../yamaar-engine" }
+yamaar-media = { path = "../yamaar-media" }
+yamaar-audio-io = { path = "../yamaar-audio-io" }
+yamaar-edit = { path = "../yamaar-edit" }
+
+[dev-dependencies]
+# app-level memory tests (tests/preview_memory.rs); the app is an internal workspace crate, nothing external
+yamaar-app = { path = "../yamaar-app" }

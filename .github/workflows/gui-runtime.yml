@@ -1,0 +1,66 @@
+# Real GUI runtime checks, kept apart from the compile gates. Nightly and on demand; NEVER blocks a pull request.
+#   * headless render (`--studio-screenshot`) on all three OSes -> PNG artifacts to look at / diff
+#   * Linux only: a real X11 window driven with synthetic input (`--selftest`, `--studio-selftest`) under Xvfb
+# Windows and macOS cannot synthesise input yet (Backend::synthesize is X11-only), so they get the render check only.
+# Not covered by any hosted runner: sound output, latency, mixed-DPI monitors, IME, trackpads, Wayland (see docs/CI.md).
+name: GUI runtime
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+
+jobs:
+  gui:
+    name: GUI (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "Linux x86_64", os: ubuntu-latest,  exe: yamaar-gui }
+          - { name: "Windows x64",  os: windows-latest, exe: yamaar-gui.exe }
+          - { name: "macOS ARM64",  os: macos-latest,       exe: yamaar-gui }
+    env:
+      MACOSX_DEPLOYMENT_TARGET: "11.0"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust toolchain
+        shell: bash
+        run: |
+          rustup toolchain install stable --profile minimal
+          rustup default stable
+      - name: "Linux: X server and fonts"
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y xvfb libasound2t64 fonts-dejavu-core fonts-inter
+      - name: Build the GUI
+        run: cargo build --release --locked -p yamaar-app --bin yamaar-gui
+      - name: Headless render (widget gallery at scale 1 and 2, Studio window once)
+        shell: bash
+        run: |
+          mkdir -p shots
+          for s in 1 2; do
+            ./target/release/${{ matrix.exe }} --screenshot shots/default-x$s.png --scale $s
+          done
+          ./target/release/${{ matrix.exe }} --studio-screenshot shots/studio.png
+          ls -l shots
+      - name: "Linux: real window self-tests under Xvfb"
+        if: runner.os == 'Linux'
+        run: |
+          xvfb-run -a -s "-screen 0 1600x1000x24" ./target/release/yamaar-gui --selftest shots/selftest.png
+          xvfb-run -a -s "-screen 0 1600x1000x24" ./target/release/yamaar-gui --studio-selftest shots/studio-selftest.png
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gui-shots-${{ runner.os }}
+          path: shots
+          if-no-files-found: warn

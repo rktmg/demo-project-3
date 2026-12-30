@@ -1,0 +1,14 @@
+{
+  "format": "YamAarStudioTheme",
+  "version": 1,
+  "name": "Graphite Pro",
+  "preset": 0,
+  "background": "FF17191F",
+  "accent": "FFA0A6B2",
+  "panel": "FF20232B",
+  "surface": "FF292D36",
+  "secondaryAccent": "FF737D8C",
+  "text": "FFE1E4EA",
+  "border": "FF3A3F49",
+  "highContrast": false
+}

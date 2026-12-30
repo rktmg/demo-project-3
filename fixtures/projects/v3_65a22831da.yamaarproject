@@ -1,0 +1,44 @@
+{
+ "format": "YamAarStudioProject",
+ "version": 3,
+ "id": "projA",
+ "name": "New Alpha",
+ "notes": "note-projA",
+ "modified": "2026-10-23T13:23:06.070+09:00",
+ "settings": {
+  "bpm": 97,
+  "sigNum": 4,
+  "sigDen": 4,
+  "loopOn": false,
+  "loopStart": 16,
+  "loopEnd": 32,
+  "playheadBeats": 0,
+  "pixelsPerBeat": 24,
+  "snapIndex": 3,
+  "noteSnapIndex": 5,
+  "clipInsertLength": 4,
+  "noteInsertLength": 0.5,
+  "selectedTrackId": -1
+ },
+ "assets": [],
+ "tracks": [
+  {
+   "id": 1,
+   "name": "Master",
+   "type": "master",
+   "colour": 4280731354,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "showAutomation": false,
+   "volume": 1,
+   "pan": 0,
+   "height": 56,
+   "automation": []
+  }
+ ],
+ "clips": []
+}

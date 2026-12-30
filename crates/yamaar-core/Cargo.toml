@@ -1,0 +1,17 @@
+[package]
+name = "yamaar-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+missing_transmute_annotations = "allow"
+
+[dependencies]

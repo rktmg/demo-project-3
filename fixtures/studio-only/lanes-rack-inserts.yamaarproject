@@ -1,0 +1,559 @@
+{
+ "rack": {
+  "channels": [
+   {
+    "id": 1,
+    "name": "Kick",
+    "source": "kick",
+    "rootNote": 60,
+    "volume": 1,
+    "pan": 0,
+    "mute": false,
+    "solo": false,
+    "routeTrackId": 2,
+    "colour": 4294937149
+   },
+   {
+    "id": 2,
+    "name": "Snare",
+    "source": "snare",
+    "rootNote": 60,
+    "volume": 1,
+    "pan": 0,
+    "mute": false,
+    "solo": false,
+    "routeTrackId": 2,
+    "colour": 4282306446,
+    "insert": 5
+   },
+   {
+    "id": 3,
+    "name": "Clap",
+    "source": "clap",
+    "rootNote": 60,
+    "volume": 1,
+    "pan": 0,
+    "mute": false,
+    "solo": false,
+    "routeTrackId": 2,
+    "colour": 4291197149
+   },
+   {
+    "id": 4,
+    "name": "Closed Hat",
+    "source": "closedhat",
+    "rootNote": 60,
+    "volume": 1,
+    "pan": 0,
+    "mute": false,
+    "solo": false,
+    "routeTrackId": 2,
+    "colour": 4293507401
+   },
+   {
+    "id": 5,
+    "name": "Open Hat",
+    "source": "openhat",
+    "rootNote": 60,
+    "volume": 1,
+    "pan": 0,
+    "mute": false,
+    "solo": false,
+    "routeTrackId": 2,
+    "colour": 4280731354
+   }
+  ],
+  "patterns": [
+   {
+    "id": 1,
+    "name": "Beat 1",
+    "steps": 16,
+    "colour": 4283083007,
+    "rows": [
+     {
+      "channelId": 1,
+      "steps": [
+       [
+        0,
+        110,
+        true
+       ],
+       [
+        7,
+        90,
+        true
+       ],
+       [
+        10,
+        100,
+        true
+       ]
+      ]
+     },
+     {
+      "channelId": 2,
+      "steps": [
+       [
+        4,
+        105,
+        true
+       ],
+       [
+        12,
+        105,
+        true
+       ]
+      ]
+     },
+     {
+      "channelId": 3,
+      "steps": [
+       [
+        12,
+        80,
+        true
+       ]
+      ]
+     },
+     {
+      "channelId": 4,
+      "steps": [
+       [
+        0,
+        70,
+        true
+       ],
+       [
+        2,
+        90,
+        true
+       ],
+       [
+        4,
+        70,
+        true
+       ],
+       [
+        6,
+        90,
+        true
+       ],
+       [
+        8,
+        70,
+        true
+       ],
+       [
+        10,
+        90,
+        true
+       ],
+       [
+        12,
+        70,
+        true
+       ]
+      ]
+     },
+     {
+      "channelId": 5,
+      "steps": [
+       [
+        14,
+        80,
+        true
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Fill",
+    "steps": 16,
+    "colour": 4294937149,
+    "rows": [
+     {
+      "channelId": 1,
+      "steps": [
+       [
+        0,
+        110,
+        true
+       ],
+       [
+        8,
+        100,
+        true
+       ]
+      ]
+     },
+     {
+      "channelId": 2,
+      "steps": [
+       [
+        4,
+        100,
+        true
+       ],
+       [
+        10,
+        90,
+        true
+       ],
+       [
+        12,
+        100,
+        true
+       ],
+       [
+        14,
+        110,
+        true
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "selectedPatternId": 1
+ },
+ "format": "YamAarStudioProject",
+ "version": 22,
+ "id": "tpl-beat-making",
+ "name": "Beat Making",
+ "tracks": [
+  {
+   "id": 1,
+   "name": "Beats",
+   "type": "pattern",
+   "colour": 4287261951,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "midiChannel": 1,
+   "midiInput": "all",
+   "midiInputChannel": 0,
+   "midiOutput": "",
+   "volume": 1,
+   "pan": 0,
+   "height": 56,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 2,
+   "name": "Drum Bus",
+   "type": "audio",
+   "colour": 4294937149,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "midiChannel": 1,
+   "midiInput": "all",
+   "midiInputChannel": 0,
+   "midiOutput": "",
+   "volume": 1,
+   "pan": 0,
+   "height": 72,
+   "sends": [],
+   "effects": [
+    {
+     "id": 1,
+     "kind": "compressor",
+     "name": "Compressor",
+     "enabled": true,
+     "bypassed": false,
+     "params": [
+      0.7666666666666667,
+      0.3244428422615251,
+      0.6666666865348816,
+      0.5111151337623596,
+      0,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Bass",
+   "type": "midi",
+   "colour": 4282306446,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "midiChannel": 1,
+   "midiInput": "all",
+   "midiInputChannel": 0,
+   "midiOutput": "",
+   "volume": 1,
+   "pan": 0,
+   "height": 72,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 5,
+   "name": "Automation",
+   "type": "pattern",
+   "colour": 4289170431,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "midiChannel": 1,
+   "midiInput": "all",
+   "midiInputChannel": 0,
+   "midiOutput": "",
+   "volume": 1,
+   "pan": 0,
+   "height": 72,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 4,
+   "name": "Master",
+   "type": "master",
+   "colour": 4280731354,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "midiChannel": 1,
+   "midiInput": "all",
+   "midiInputChannel": 0,
+   "midiOutput": "",
+   "volume": 1,
+   "pan": 0,
+   "height": 56,
+   "sends": [],
+   "effects": []
+  }
+ ],
+ "clips": [
+  {
+   "id": 1,
+   "trackId": 3,
+   "type": "midi",
+   "name": "Bass",
+   "start": 0,
+   "length": 16,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "notes": [],
+   "lane": 4
+  },
+  {
+   "patternId": 1,
+   "id": 2,
+   "trackId": 1,
+   "type": "pattern",
+   "name": "Beat 1",
+   "length": 16,
+   "sourceLength": 16,
+   "lane": 1
+  },
+  {
+   "id": 100,
+   "trackId": 3,
+   "type": "midi",
+   "name": "Lane 2 notes",
+   "start": 0,
+   "length": 4,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 4,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "notes": [
+    {
+     "id": 1,
+     "pitch": 72,
+     "velocity": 0.8,
+     "start": 0,
+     "length": 0.5
+    },
+    {
+     "id": 2,
+     "pitch": 73,
+     "velocity": 0.8,
+     "start": 1,
+     "length": 0.5
+    },
+    {
+     "id": 3,
+     "pitch": 74,
+     "velocity": 0.8,
+     "start": 2,
+     "length": 0.5
+    },
+    {
+     "id": 4,
+     "pitch": 75,
+     "velocity": 0.8,
+     "start": 3,
+     "length": 0.5
+    }
+   ],
+   "lane": 2
+  },
+  {
+   "id": 101,
+   "trackId": 3,
+   "type": "midi",
+   "name": "Lane 3 notes",
+   "start": 4,
+   "length": 4,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 4,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "notes": [
+    {
+     "id": 1,
+     "pitch": 55,
+     "velocity": 0.8,
+     "start": 0,
+     "length": 0.5
+    },
+    {
+     "id": 2,
+     "pitch": 56,
+     "velocity": 0.8,
+     "start": 1,
+     "length": 0.5
+    },
+    {
+     "id": 3,
+     "pitch": 57,
+     "velocity": 0.8,
+     "start": 2,
+     "length": 0.5
+    },
+    {
+     "id": 4,
+     "pitch": 58,
+     "velocity": 0.8,
+     "start": 3,
+     "length": 0.5
+    }
+   ],
+   "lane": 3
+  },
+  {
+   "automationTarget": {
+    "insert": 5,
+    "control": "volume"
+   },
+   "automationPoints": [
+    {
+     "beat": 0,
+     "value": 0.4,
+     "curve": "linear"
+    }
+   ],
+   "id": 102,
+   "trackId": 5,
+   "type": "automation",
+   "name": "Insert 5 volume",
+   "length": 8,
+   "sourceLength": 8,
+   "lane": 5
+  },
+  {
+   "id": 200,
+   "trackId": -1,
+   "type": "midi",
+   "name": "Trackless lane clip",
+   "start": 8,
+   "length": 4,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 4,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "notes": [
+    {
+     "id": 1,
+     "pitch": 64,
+     "velocity": 0.9,
+     "start": 0,
+     "length": 2
+    }
+   ],
+   "lane": 6
+  },
+  {
+   "patternId": 2,
+   "id": 110,
+   "trackId": 1,
+   "type": "pattern",
+   "name": "Lane 2 fill",
+   "length": 8,
+   "sourceLength": 8,
+   "lane": 2,
+   "start": 0
+  },
+  {
+   "patternId": 2,
+   "id": 111,
+   "trackId": 1,
+   "type": "pattern",
+   "name": "Lane 3 fill",
+   "length": 8,
+   "sourceLength": 8,
+   "lane": 3,
+   "start": 8
+  }
+ ],
+ "beatLabInserts": [
+  {
+   "index": 5,
+   "volume": 0.5,
+   "pan": -0.5,
+   "mute": false,
+   "solo": false
+  }
+ ],
+ "beatLabLanes": [
+  {
+   "lane": 3,
+   "name": "Muted bass",
+   "mute": true
+  }
+ ]
+}

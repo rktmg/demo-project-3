@@ -1,0 +1,29 @@
+[package]
+name = "yamaar-audio-io"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# Not `workspace = true`: this crate talks to operating-system audio APIs and therefore needs `unsafe` FFI.
+# Unsafe code is `deny`-by-default and allowed only in the platform modules (each documents why).
+[lints.rust]
+unsafe_code = "deny"
+[lints.clippy]
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+missing_transmute_annotations = "allow"
+
+[features]
+default = ["native"]
+# Platform back-ends (ALSA on Linux, winmm on Windows, AudioQueue on macOS). `--no-default-features` builds only the portable core.
+native = []
+# Type-check the Windows and macOS back-ends on any host (`cargo check --features check-foreign-backends`). For CI only: they cannot be linked or run elsewhere.
+check-foreign-backends = []
+
+[dependencies]
+yamaar-core = { path = "../yamaar-core" }
+yamaar-model = { path = "../yamaar-model" }
+yamaar-engine = { path = "../yamaar-engine" }
+yamaar-media = { path = "../yamaar-media" }

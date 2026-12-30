@@ -1,0 +1,37 @@
+[package]
+name = "yamaar-app"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+yamaar-core = { path = "../yamaar-core" }
+yamaar-model = { path = "../yamaar-model" }
+yamaar-edit = { path = "../yamaar-edit" }
+yamaar-midi = { path = "../yamaar-midi" }
+yamaar-dsp = { path = "../yamaar-dsp" }
+yamaar-project = { path = "../yamaar-project" }
+yamaar-engine = { path = "../yamaar-engine" }
+yamaar-ui = { path = "../yamaar-ui" }
+yamaar-gfx = { path = "../yamaar-gfx" }
+yamaar-window = { path = "../yamaar-window" }
+yamaar-audio-io = { path = "../yamaar-audio-io" }
+yamaar-midi-io = { path = "../yamaar-midi-io" }
+yamaar-media = { path = "../yamaar-media" }
+yamaar-fxparams = { path = "../yamaar-fxparams" }
+yamaar-plugin-engine = { path = "../yamaar-plugin-engine" }
+
+[[bin]]
+name = "yamaar"
+path = "src/main.rs"
+
+[[bin]]
+name = "yamaar-gui"
+path = "src/bin/yamaar_gui.rs"
+
+[dev-dependencies]
+yamaar-test-x11 = { path = "../yamaar-test-x11" }

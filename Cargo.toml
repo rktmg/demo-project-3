@@ -1,0 +1,40 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/yamaar-core", "crates/yamaar-model", "crates/yamaar-edit", "crates/yamaar-project", "crates/yamaar-fxparams", "crates/yamaar-dsp", "crates/yamaar-engine",
+  "crates/yamaar-audio-io", "crates/yamaar-midi-io", "crates/yamaar-media", "crates/yamaar-midi", "crates/yamaar-plugin-host",
+  "crates/yamaar-shm", "crates/yamaar-plugin-sandbox", "crates/yamaar-plugin-worker", "crates/yamaar-plugin-engine", "crates/yamaar-test-plugins", "crates/yamaar-test-x11", "crates/yamaar-gfx", "crates/yamaar-ui", "crates/yamaar-window",
+    "crates/yamaar-gui-tests", "crates/yamaar-app", "crates/yamaar-tests",
+]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2021"
+publish = false
+license = "LicenseRef-Proprietary"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+# Style lints that fight the numeric / FFI code on purpose: index loops over parallel DSP buffers, NaN-aware comparisons
+# (`!(a >= b)`), identical colour branches, untyped `transmute` of dlsym pointers. Real defects stay denied.
+[workspace.lints.clippy]
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+missing_transmute_annotations = "allow"
+
+[profile.release]
+debug = false
+
+# The audio callback has the same deadline in a debug build. Unoptimised, the engine takes some six times longer and
+# with a few tracks of effects misses deadlines even when nothing changes (measured with `callback_timing`). So the
+# crates the callback runs in are optimised in debug builds too. Debug assertions and overflow checks stay on.
+[profile.dev.package.yamaar-core]
+opt-level = 3
+[profile.dev.package.yamaar-dsp]
+opt-level = 3
+[profile.dev.package.yamaar-engine]
+opt-level = 3
+[profile.dev.package.yamaar-audio-io]
+opt-level = 3

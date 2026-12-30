@@ -1,0 +1,15 @@
+[package]
+name = "yamaar-engine"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+yamaar-core = { path = "../yamaar-core" }
+yamaar-model = { path = "../yamaar-model" }
+yamaar-dsp = { path = "../yamaar-dsp" }
+yamaar-media = { path = "../yamaar-media" }

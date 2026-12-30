@@ -1,0 +1,34 @@
+[package]
+name = "yamaar-gui-tests"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# Test crate only: tests/alloc_free_render.rs needs `unsafe impl GlobalAlloc` (a counting allocator).
+# No production crate may do this (they inherit `unsafe_code = forbid` / `deny` and the platform modules opt in explicitly).
+[lints.rust]
+unsafe_code = "allow"
+[lints.clippy]
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+missing_transmute_annotations = "allow"
+
+[dependencies]
+yamaar-gfx = { path = "../yamaar-gfx" }
+yamaar-ui = { path = "../yamaar-ui", features = ["layout-trace"] }
+yamaar-window = { path = "../yamaar-window" }
+yamaar-fxparams = { path = "../yamaar-fxparams" }
+yamaar-model = { path = "../yamaar-model" }
+yamaar-project = { path = "../yamaar-project" }
+yamaar-audio-io = { path = "../yamaar-audio-io" }
+yamaar-midi-io = { path = "../yamaar-midi-io" }
+yamaar-midi = { path = "../yamaar-midi" }
+yamaar-core = { path = "../yamaar-core" }
+yamaar-engine = { path = "../yamaar-engine" }
+yamaar-edit = { path = "../yamaar-edit" }
+yamaar-media = { path = "../yamaar-media" }
+
+[dev-dependencies]
+yamaar-app = { path = "../yamaar-app" }

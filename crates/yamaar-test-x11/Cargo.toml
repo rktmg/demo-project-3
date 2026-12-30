@@ -1,0 +1,15 @@
+[package]
+name = "yamaar-test-x11"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# Test support only: reads pixels and sends events on a private Xvfb server through Xlib (dlopen), so it needs `unsafe`.
+# No dependencies; only dev-dependencies of test binaries may use it (checked by the dependency guard).
+[lints.rust]
+unsafe_code = "allow"
+[lints.clippy]
+missing_safety_doc = "allow"
+missing_transmute_annotations = "allow"
+type_complexity = "allow"

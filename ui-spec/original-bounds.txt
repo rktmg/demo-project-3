@@ -1,0 +1,386 @@
+1100x700 N3yam10IconButtonE [Open project - shows the Projects list] 48 10 30 32
+1100x700 N3yam10IconButtonE [Save project (Ctrl/Cmd+S): tracks, clips, MIDI, mixer, tempo, loop, automation and notes] 82 10 30 32
+1100x700 N3yam10IconButtonE [Undo (Ctrl+Z)] 116 10 30 32
+1100x700 N3yam10IconButtonE [Redo (Ctrl+Y)] 150 10 30 32
+1100x700 N3yam10IconButtonE [Return to start (Home)] 194 9 34 34
+1100x700 N3yam10IconButtonE [Play / pause (Space)] 232 9 34 34
+1100x700 N3yam10IconButtonE [Pause] 270 9 34 34
+1100x700 N3yam10IconButtonE [Stop] 308 9 34 34
+1100x700 N3yam10IconButtonE [Record the armed audio and MIDI tracks (right-click: punch in / out, pre-roll, count-in, MIDI overdub / replace, recordings folder)] 346 9 34 34
+1100x700 N3yam10IconButtonE [Loop] 674 10 30 32
+1100x700 N3yam10IconButtonE [Metronome: a click on every beat while playing and recording (right-click: count-in bars)] 708 10 30 32
+1100x700 N3yam10IconButtonE [Follow playhead] 742 10 30 32
+1100x700 N3yam10IconButtonE [Export / render] 1022 10 32 32
+1100x700 N3yam10IconButtonE [Project notes - lyrics, chords, structure, recording instructions] 1058 10 32 32
+1100x700 N3yam16ModeSwitchButtonE [Switch workspace: Studio Mode / YamAar Beat Lab (the project, playback and undo history stay as they are)] 808 12 34 28
+1100x700 N3yam17SidebarIconButtonE [Browser] 5 58 34 34
+1100x700 N3yam12BrowserPanel4ChipE [Home] 52 131 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Favorites] 52 162 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Instruments] 52 193 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Effects] 52 224 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Samples] 52 255 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Packs] 52 286 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Desktop] 52 317 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Files] 52 348 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Templates] 52 379 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Demo Projects] 52 410 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Recordings] 52 441 260 30
+1100x700 N3yam12BrowserPanel4ChipE [Browser Settings] 52 472 260 30
+1100x700 N4juce10TextButtonE [Play / Pause the preview] 60 629 64 37
+1100x700 N4juce10TextButtonE [Stop the preview] 130 629 54 37
+1100x700 N3yam17SidebarIconButtonE [Projects] 5 96 34 34
+1100x700 N3yam17SidebarIconButtonE [Instrument] 5 134 34 34
+1100x700 N3yam17SidebarIconButtonE [Effect] 5 172 34 34
+1100x700 N3yam17SidebarIconButtonE [Sample] 5 210 34 34
+1100x700 N3yam17SidebarIconButtonE [Render] 5 248 34 34
+1100x700 N3yam17SidebarIconButtonE [Setting] 5 286 34 34
+1100x700 N3yam17SidebarIconButtonE [Dashboard (the open project stays open; come back from the Dashboard)] 5 324 34 34
+1100x700 N3yam10IconButtonE [Collapse / expand the browser] 5 636 34 34
+1100x700 N3yam10IconButtonE [Add audio track] 331 56 30 28
+1100x700 N3yam10IconButtonE [Add MIDI track] 363 56 30 28
+1100x700 N3yam10IconButtonE [Add folder track] 395 56 30 28
+1100x700 N3yam10IconButtonE [Minimize all tracks] 427 56 30 28
+1100x700 N3yam10IconButtonE [Expand all tracks] 459 56 30 28
+1100x700 N3yam10IconButtonE [Pointer tool: select, move and resize clips] 557 56 30 28
+1100x700 N3yam10IconButtonE [Lasso tool: draw around clips to select them] 589 56 30 28
+1100x700 N3yam10IconButtonE [Range tool: select a time range on a track] 621 56 30 28
+1100x700 N3yam10IconButtonE [Time stretch tool: drag the right edge of a selected audio clip to make it longer or shorter. The pitch is kept; the file is never changed.] 653 56 30 28
+1100x700 N3yam10IconButtonE [Knife tool: click a clip to split it] 685 56 30 28
+1100x700 N3yam10IconButtonE [Delete selected clips] 725 56 30 28
+1100x700 N3yam10IconButtonE [Reverse the selected clips (audio and MIDI)] 757 56 30 28
+1100x700 N3yam10IconButtonE [Show / hide automation lane for the selected track] 789 56 30 28
+1100x700 N3yam10IconButtonE [Zoom out (also Ctrl/Cmd + wheel)] 1059 335 20 16
+1100x700 N3yam10IconButtonE [Zoom in (also Ctrl/Cmd + wheel)] 1080 335 20 16
+1100x700 N3yam10IconButtonE [Smaller tracks (track height zoom)] 1084 294 16 20
+1100x700 N3yam10IconButtonE [Taller tracks (track height zoom)] 1084 315 16 20
+1100x700 N3yam10IconButtonE [Track menu] 515 149 18 18
+1100x700 N3yam10IconButtonE [Mute] 334 173 22 20
+1100x700 N3yam10IconButtonE [Solo] 358 173 22 20
+1100x700 N3yam10IconButtonE [Track menu] 515 221 18 18
+1100x700 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 344 245 22 20
+1100x700 N3yam10IconButtonE [Mute] 368 245 22 20
+1100x700 N3yam10IconButtonE [Solo] 392 245 22 20
+1100x700 N3yam10IconButtonE [Track menu] 515 284 18 18
+1100x700 N3yam10IconButtonE [Mute] 334 308 22 20
+1100x700 N3yam10IconButtonE [Solo] 358 308 22 20
+1100x700 N3yam9TabButtonE [] 325 356 90 30
+1100x700 N3yam9TabButtonE [] 495 356 104 30
+1100x700 N3yam9TabButtonE [] 599 356 90 30
+1100x700 N3yam9TabButtonE [] 689 356 112 30
+1100x700 N3yam9TabButtonE [] 801 356 112 30
+1100x700 N3yam9TabButtonE [Device: the selected channel's instrument, effects in processing order, and output] 415 356 80 30
+1100x700 N3yam10IconButtonE [Mute] 331 552 36 22
+1100x700 N3yam10IconButtonE [Solo] 369 552 36 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 330 484 76 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 330 500 76 14
+1100x700 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 417 552 23 22
+1100x700 N3yam10IconButtonE [Mute] 442 552 23 22
+1100x700 N3yam10IconButtonE [Solo] 467 552 24 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 416 484 76 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 416 500 76 14
+1100x700 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 503 552 23 22
+1100x700 N3yam10IconButtonE [Mute] 528 552 23 22
+1100x700 N3yam10IconButtonE [Solo] 553 552 24 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 502 484 76 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 502 500 76 14
+1100x700 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 589 552 23 22
+1100x700 N3yam10IconButtonE [Mute] 614 552 23 22
+1100x700 N3yam10IconButtonE [Solo] 639 552 24 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 588 484 76 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 588 500 76 14
+1100x700 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 675 552 23 22
+1100x700 N3yam10IconButtonE [Mute] 700 552 23 22
+1100x700 N3yam10IconButtonE [Solo] 725 552 24 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 674 484 76 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 674 500 76 14
+1100x700 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 761 552 23 22
+1100x700 N3yam10IconButtonE [Mute] 786 552 23 22
+1100x700 N3yam10IconButtonE [Solo] 811 552 24 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 760 484 76 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 760 500 76 14
+1100x700 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 847 552 23 22
+1100x700 N3yam10IconButtonE [Mute] 872 552 23 22
+1100x700 N3yam10IconButtonE [Solo] 897 552 24 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 846 484 76 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 846 500 76 14
+1100x700 N3yam10IconButtonE [Mute] 1002 534 45 22
+1100x700 N3yam10IconButtonE [Solo] 1049 534 45 22
+1100x700 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 1001 466 94 14
+1100x700 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 1001 482 94 14
+1100x700 N3yam17PanelToggleButtonE [Hide the editor panel (the Editor Bar stays; click Show to bring the panel back as it was)] 1032 360 62 22
+1100x700 N3yam10IconButtonE [Full: show the editor in the whole arrangement area] 978 360 24 22
+1100x700 N3yam10IconButtonE [Open the editor panel in its own window] 1004 360 24 22
+1480x900 N3yam10IconButtonE [Open project - shows the Projects list] 220 10 30 32
+1480x900 N3yam10IconButtonE [Save project (Ctrl/Cmd+S): tracks, clips, MIDI, mixer, tempo, loop, automation and notes] 254 10 30 32
+1480x900 N3yam10IconButtonE [Undo (Ctrl+Z)] 288 10 30 32
+1480x900 N3yam10IconButtonE [Redo (Ctrl+Y)] 322 10 30 32
+1480x900 N3yam10IconButtonE [Return to start (Home)] 366 9 34 34
+1480x900 N3yam10IconButtonE [Play / pause (Space)] 404 9 34 34
+1480x900 N3yam10IconButtonE [Pause] 442 9 34 34
+1480x900 N3yam10IconButtonE [Stop] 480 9 34 34
+1480x900 N3yam10IconButtonE [Record the armed audio and MIDI tracks (right-click: punch in / out, pre-roll, count-in, MIDI overdub / replace, recordings folder)] 518 9 34 34
+1480x900 N3yam10IconButtonE [Loop] 954 10 30 32
+1480x900 N3yam10IconButtonE [Metronome: a click on every beat while playing and recording (right-click: count-in bars)] 988 10 30 32
+1480x900 N3yam10IconButtonE [Follow playhead] 1022 10 30 32
+1480x900 N3yam10IconButtonE [Automation read] 1056 10 30 32
+1480x900 N3yam10IconButtonE [Export / render] 1402 10 32 32
+1480x900 N3yam10IconButtonE [Project notes - lyrics, chords, structure, recording instructions] 1438 10 32 32
+1480x900 N3yam16ModeSwitchButtonE [Switch workspace: Studio Mode / YamAar Beat Lab (the project, playback and undo history stay as they are)] 1126 12 96 28
+1480x900 N3yam17SidebarIconButtonE [Browser] 5 58 34 34
+1480x900 N3yam12BrowserPanel4ChipE [Home] 52 131 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Favorites] 52 162 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Instruments] 52 193 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Effects] 52 224 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Samples] 52 255 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Packs] 52 286 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Desktop] 52 317 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Files] 52 348 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Templates] 52 379 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Demo Projects] 52 410 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Recordings] 52 441 260 30
+1480x900 N3yam12BrowserPanel4ChipE [Browser Settings] 52 472 260 30
+1480x900 N4juce10TextButtonE [Play / Pause the preview] 60 829 64 37
+1480x900 N4juce10TextButtonE [Stop the preview] 130 829 54 37
+1480x900 N3yam17SidebarIconButtonE [Projects] 5 96 34 34
+1480x900 N3yam17SidebarIconButtonE [Instrument] 5 134 34 34
+1480x900 N3yam17SidebarIconButtonE [Effect] 5 172 34 34
+1480x900 N3yam17SidebarIconButtonE [Sample] 5 210 34 34
+1480x900 N3yam17SidebarIconButtonE [Render] 5 248 34 34
+1480x900 N3yam17SidebarIconButtonE [Setting] 5 286 34 34
+1480x900 N3yam17SidebarIconButtonE [Dashboard (the open project stays open; come back from the Dashboard)] 5 324 34 34
+1480x900 N3yam10IconButtonE [Collapse / expand the browser] 5 836 34 34
+1480x900 N3yam10IconButtonE [Add audio track] 331 56 30 28
+1480x900 N3yam10IconButtonE [Add MIDI track] 363 56 30 28
+1480x900 N3yam10IconButtonE [Add folder track] 395 56 30 28
+1480x900 N3yam10IconButtonE [Minimize all tracks] 427 56 30 28
+1480x900 N3yam10IconButtonE [Expand all tracks] 459 56 30 28
+1480x900 N3yam10IconButtonE [Pointer tool: select, move and resize clips] 557 56 30 28
+1480x900 N3yam10IconButtonE [Lasso tool: draw around clips to select them] 589 56 30 28
+1480x900 N3yam10IconButtonE [Range tool: select a time range on a track] 621 56 30 28
+1480x900 N3yam10IconButtonE [Time stretch tool: drag the right edge of a selected audio clip to make it longer or shorter. The pitch is kept; the file is never changed.] 653 56 30 28
+1480x900 N3yam10IconButtonE [Knife tool: click a clip to split it] 685 56 30 28
+1480x900 N3yam10IconButtonE [Delete selected clips] 725 56 30 28
+1480x900 N3yam10IconButtonE [Reverse the selected clips (audio and MIDI)] 757 56 30 28
+1480x900 N3yam10IconButtonE [Show / hide automation lane for the selected track] 789 56 30 28
+1480x900 N3yam10IconButtonE [Show / hide the Mixer (click again to close the editor panel)] 831 56 52 28
+1480x900 N3yam10IconButtonE [Show / hide the Device workspace: the selected channel's instrument, effects and output (click again to close the editor panel)] 885 56 56 28
+1480x900 N3yam10IconButtonE [Show / hide the MIDI Editor (click again to close the editor panel)] 943 56 80 28
+1480x900 N3yam10IconButtonE [Show / hide the Plugins (click again to close the editor panel)] 1025 56 60 28
+1480x900 N3yam10IconButtonE [Show / hide the Audio Editor (click again to close the editor panel)] 1087 56 88 28
+1480x900 N3yam10IconButtonE [Show / hide the Beat Station: patterns and step sequencer (click again to close the editor panel)] 1177 56 92 28
+1480x900 N3yam10IconButtonE [Zoom out (also Ctrl/Cmd + wheel)] 1439 535 20 16
+1480x900 N3yam10IconButtonE [Zoom in (also Ctrl/Cmd + wheel)] 1460 535 20 16
+1480x900 N3yam10IconButtonE [Smaller tracks (track height zoom)] 1464 494 16 20
+1480x900 N3yam10IconButtonE [Taller tracks (track height zoom)] 1464 515 16 20
+1480x900 N3yam10IconButtonE [Track menu] 515 149 18 18
+1480x900 N3yam10IconButtonE [Mute] 334 173 22 20
+1480x900 N3yam10IconButtonE [Solo] 358 173 22 20
+1480x900 N3yam10IconButtonE [Track menu] 515 221 18 18
+1480x900 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 344 245 22 20
+1480x900 N3yam10IconButtonE [Mute] 368 245 22 20
+1480x900 N3yam10IconButtonE [Solo] 392 245 22 20
+1480x900 N3yam10IconButtonE [Track menu] 515 293 18 18
+1480x900 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 344 317 22 20
+1480x900 N3yam10IconButtonE [Mute] 368 317 22 20
+1480x900 N3yam10IconButtonE [Solo] 392 317 22 20
+1480x900 N3yam10IconButtonE [Track menu] 515 365 18 18
+1480x900 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it (track menu: MIDI input, input channel, MIDI channel, output)] 334 389 22 20
+1480x900 N3yam10IconButtonE [Mute] 358 389 22 20
+1480x900 N3yam10IconButtonE [Solo] 382 389 22 20
+1480x900 N3yam10IconButtonE [Track menu] 515 437 18 18
+1480x900 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it (track menu: MIDI input, input channel, MIDI channel, output)] 334 461 22 20
+1480x900 N3yam10IconButtonE [Mute] 358 461 22 20
+1480x900 N3yam10IconButtonE [Solo] 382 461 22 20
+1480x900 N3yam10IconButtonE [Track menu] 515 484 18 18
+1480x900 N3yam10IconButtonE [Mute] 334 508 22 20
+1480x900 N3yam10IconButtonE [Solo] 358 508 22 20
+1480x900 N3yam10IconButtonE [EDITOR: show or hide the Editor Bar panel (Mixer, MIDI Editor, Plugins, Audio Editor, Beat Station)] 1143 92 64 24
+1480x900 N3yam9TabButtonE [] 325 556 90 30
+1480x900 N3yam9TabButtonE [] 495 556 104 30
+1480x900 N3yam9TabButtonE [] 599 556 90 30
+1480x900 N3yam9TabButtonE [] 689 556 112 30
+1480x900 N3yam9TabButtonE [] 801 556 112 30
+1480x900 N3yam9TabButtonE [Device: the selected channel's instrument, effects in processing order, and output] 415 556 80 30
+1480x900 N3yam10IconButtonE [Mute] 331 752 36 22
+1480x900 N3yam10IconButtonE [Solo] 369 752 36 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 330 684 76 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 330 700 76 14
+1480x900 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 417 752 23 22
+1480x900 N3yam10IconButtonE [Mute] 442 752 23 22
+1480x900 N3yam10IconButtonE [Solo] 467 752 24 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 416 684 76 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 416 700 76 14
+1480x900 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 503 752 23 22
+1480x900 N3yam10IconButtonE [Mute] 528 752 23 22
+1480x900 N3yam10IconButtonE [Solo] 553 752 24 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 502 684 76 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 502 700 76 14
+1480x900 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 589 752 23 22
+1480x900 N3yam10IconButtonE [Mute] 614 752 23 22
+1480x900 N3yam10IconButtonE [Solo] 639 752 24 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 588 684 76 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 588 700 76 14
+1480x900 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 675 752 23 22
+1480x900 N3yam10IconButtonE [Mute] 700 752 23 22
+1480x900 N3yam10IconButtonE [Solo] 725 752 24 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 674 684 76 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 674 700 76 14
+1480x900 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 761 752 23 22
+1480x900 N3yam10IconButtonE [Mute] 786 752 23 22
+1480x900 N3yam10IconButtonE [Solo] 811 752 24 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 760 684 76 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 760 700 76 14
+1480x900 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 847 752 23 22
+1480x900 N3yam10IconButtonE [Mute] 872 752 23 22
+1480x900 N3yam10IconButtonE [Solo] 897 752 24 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 846 684 76 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 846 700 76 14
+1480x900 N3yam10IconButtonE [Mute] 1382 734 45 22
+1480x900 N3yam10IconButtonE [Solo] 1429 734 45 22
+1480x900 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 1381 666 94 14
+1480x900 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 1381 682 94 14
+1480x900 N3yam17PanelToggleButtonE [Hide the editor panel (the Editor Bar stays; click Show to bring the panel back as it was)] 1412 560 62 22
+1480x900 N3yam10IconButtonE [Full: show the editor in the whole arrangement area] 1358 560 24 22
+1480x900 N3yam10IconButtonE [Open the editor panel in its own window] 1384 560 24 22
+1920x1080 N3yam10IconButtonE [Open project - shows the Projects list] 220 10 30 32
+1920x1080 N3yam10IconButtonE [Save project (Ctrl/Cmd+S): tracks, clips, MIDI, mixer, tempo, loop, automation and notes] 254 10 30 32
+1920x1080 N3yam10IconButtonE [Undo (Ctrl+Z)] 288 10 30 32
+1920x1080 N3yam10IconButtonE [Redo (Ctrl+Y)] 322 10 30 32
+1920x1080 N3yam10IconButtonE [Return to start (Home)] 366 9 34 34
+1920x1080 N3yam10IconButtonE [Play / pause (Space)] 404 9 34 34
+1920x1080 N3yam10IconButtonE [Pause] 442 9 34 34
+1920x1080 N3yam10IconButtonE [Stop] 480 9 34 34
+1920x1080 N3yam10IconButtonE [Record the armed audio and MIDI tracks (right-click: punch in / out, pre-roll, count-in, MIDI overdub / replace, recordings folder)] 518 9 34 34
+1920x1080 N3yam10IconButtonE [Loop] 954 10 30 32
+1920x1080 N3yam10IconButtonE [Metronome: a click on every beat while playing and recording (right-click: count-in bars)] 988 10 30 32
+1920x1080 N3yam10IconButtonE [Follow playhead] 1022 10 30 32
+1920x1080 N3yam10IconButtonE [Automation read] 1056 10 30 32
+1920x1080 N3yam10IconButtonE [Automation write: record fader, pan, send and effect-knob moves while playing (right-click: Write / Touch / Latch mode)] 1090 10 30 32
+1920x1080 N3yam10IconButtonE [Pre-roll: when recording starts, the transport starts one bar before the playhead] 1124 10 30 32
+1920x1080 N3yam10IconButtonE [Export / render] 1842 10 32 32
+1920x1080 N3yam10IconButtonE [Project notes - lyrics, chords, structure, recording instructions] 1878 10 32 32
+1920x1080 N3yam16ModeSwitchButtonE [Switch workspace: Studio Mode / YamAar Beat Lab (the project, playback and undo history stay as they are)] 1566 12 96 28
+1920x1080 N3yam17SidebarIconButtonE [Browser] 5 58 34 34
+1920x1080 N3yam12BrowserPanel4ChipE [Home] 52 131 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Favorites] 52 162 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Instruments] 52 193 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Effects] 52 224 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Samples] 52 255 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Packs] 52 286 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Desktop] 52 317 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Files] 52 348 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Templates] 52 379 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Demo Projects] 52 410 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Recordings] 52 441 260 30
+1920x1080 N3yam12BrowserPanel4ChipE [Browser Settings] 52 472 260 30
+1920x1080 N4juce10TextButtonE [Play / Pause the preview] 60 1009 64 37
+1920x1080 N4juce10TextButtonE [Stop the preview] 130 1009 54 37
+1920x1080 N3yam17SidebarIconButtonE [Projects] 5 96 34 34
+1920x1080 N3yam17SidebarIconButtonE [Instrument] 5 134 34 34
+1920x1080 N3yam17SidebarIconButtonE [Effect] 5 172 34 34
+1920x1080 N3yam17SidebarIconButtonE [Sample] 5 210 34 34
+1920x1080 N3yam17SidebarIconButtonE [Render] 5 248 34 34
+1920x1080 N3yam17SidebarIconButtonE [Setting] 5 286 34 34
+1920x1080 N3yam17SidebarIconButtonE [Dashboard (the open project stays open; come back from the Dashboard)] 5 324 34 34
+1920x1080 N3yam10IconButtonE [Collapse / expand the browser] 5 1016 34 34
+1920x1080 N3yam10IconButtonE [Add audio track] 331 56 30 28
+1920x1080 N3yam10IconButtonE [Add MIDI track] 363 56 30 28
+1920x1080 N3yam10IconButtonE [Add folder track] 395 56 30 28
+1920x1080 N3yam10IconButtonE [Minimize all tracks] 427 56 30 28
+1920x1080 N3yam10IconButtonE [Expand all tracks] 459 56 30 28
+1920x1080 N3yam10IconButtonE [Pointer tool: select, move and resize clips] 557 56 30 28
+1920x1080 N3yam10IconButtonE [Lasso tool: draw around clips to select them] 589 56 30 28
+1920x1080 N3yam10IconButtonE [Range tool: select a time range on a track] 621 56 30 28
+1920x1080 N3yam10IconButtonE [Time stretch tool: drag the right edge of a selected audio clip to make it longer or shorter. The pitch is kept; the file is never changed.] 653 56 30 28
+1920x1080 N3yam10IconButtonE [Knife tool: click a clip to split it] 685 56 30 28
+1920x1080 N3yam10IconButtonE [Delete selected clips] 725 56 30 28
+1920x1080 N3yam10IconButtonE [Reverse the selected clips (audio and MIDI)] 757 56 30 28
+1920x1080 N3yam10IconButtonE [Show / hide automation lane for the selected track] 789 56 30 28
+1920x1080 N3yam10IconButtonE [Show / hide the Mixer (click again to close the editor panel)] 831 56 52 28
+1920x1080 N3yam10IconButtonE [Show / hide the Device workspace: the selected channel's instrument, effects and output (click again to close the editor panel)] 885 56 56 28
+1920x1080 N3yam10IconButtonE [Show / hide the MIDI Editor (click again to close the editor panel)] 943 56 80 28
+1920x1080 N3yam10IconButtonE [Show / hide the Plugins (click again to close the editor panel)] 1025 56 60 28
+1920x1080 N3yam10IconButtonE [Show / hide the Audio Editor (click again to close the editor panel)] 1087 56 88 28
+1920x1080 N3yam10IconButtonE [Show / hide the Beat Station: patterns and step sequencer (click again to close the editor panel)] 1177 56 92 28
+1920x1080 N3yam10IconButtonE [Zoom out (also Ctrl/Cmd + wheel)] 1879 715 20 16
+1920x1080 N3yam10IconButtonE [Zoom in (also Ctrl/Cmd + wheel)] 1900 715 20 16
+1920x1080 N3yam10IconButtonE [Smaller tracks (track height zoom)] 1904 674 16 20
+1920x1080 N3yam10IconButtonE [Taller tracks (track height zoom)] 1904 695 16 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 149 18 18
+1920x1080 N3yam10IconButtonE [Mute] 334 173 22 20
+1920x1080 N3yam10IconButtonE [Solo] 358 173 22 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 221 18 18
+1920x1080 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 344 245 22 20
+1920x1080 N3yam10IconButtonE [Mute] 368 245 22 20
+1920x1080 N3yam10IconButtonE [Solo] 392 245 22 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 293 18 18
+1920x1080 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 344 317 22 20
+1920x1080 N3yam10IconButtonE [Mute] 368 317 22 20
+1920x1080 N3yam10IconButtonE [Solo] 392 317 22 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 365 18 18
+1920x1080 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it (track menu: MIDI input, input channel, MIDI channel, output)] 334 389 22 20
+1920x1080 N3yam10IconButtonE [Mute] 358 389 22 20
+1920x1080 N3yam10IconButtonE [Solo] 382 389 22 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 437 18 18
+1920x1080 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it (track menu: MIDI input, input channel, MIDI channel, output)] 334 461 22 20
+1920x1080 N3yam10IconButtonE [Mute] 358 461 22 20
+1920x1080 N3yam10IconButtonE [Solo] 382 461 22 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 565 18 18
+1920x1080 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it (track menu: MIDI input, input channel, MIDI channel, output)] 334 589 22 20
+1920x1080 N3yam10IconButtonE [Mute] 358 589 22 20
+1920x1080 N3yam10IconButtonE [Solo] 382 589 22 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 637 18 18
+1920x1080 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 334 661 22 20
+1920x1080 N3yam10IconButtonE [Mute] 358 661 22 20
+1920x1080 N3yam10IconButtonE [Solo] 382 661 22 20
+1920x1080 N3yam10IconButtonE [Track menu] 515 664 18 18
+1920x1080 N3yam10IconButtonE [Mute] 334 688 22 20
+1920x1080 N3yam10IconButtonE [Solo] 358 688 22 20
+1920x1080 N3yam10IconButtonE [EDITOR: show or hide the Editor Bar panel (Mixer, MIDI Editor, Plugins, Audio Editor, Beat Station)] 1143 92 64 24
+1920x1080 N3yam9TabButtonE [] 325 736 90 30
+1920x1080 N3yam9TabButtonE [] 495 736 104 30
+1920x1080 N3yam9TabButtonE [] 599 736 90 30
+1920x1080 N3yam9TabButtonE [] 689 736 112 30
+1920x1080 N3yam9TabButtonE [] 801 736 112 30
+1920x1080 N3yam9TabButtonE [Device: the selected channel's instrument, effects in processing order, and output] 415 736 80 30
+1920x1080 N3yam10IconButtonE [Mute] 331 932 36 22
+1920x1080 N3yam10IconButtonE [Solo] 369 932 36 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 330 864 76 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 330 880 76 14
+1920x1080 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 417 932 23 22
+1920x1080 N3yam10IconButtonE [Mute] 442 932 23 22
+1920x1080 N3yam10IconButtonE [Solo] 467 932 24 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 416 864 76 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 416 880 76 14
+1920x1080 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 503 932 23 22
+1920x1080 N3yam10IconButtonE [Mute] 528 932 23 22
+1920x1080 N3yam10IconButtonE [Solo] 553 932 24 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 502 864 76 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 502 880 76 14
+1920x1080 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 589 932 23 22
+1920x1080 N3yam10IconButtonE [Mute] 614 932 23 22
+1920x1080 N3yam10IconButtonE [Solo] 639 932 24 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 588 864 76 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 588 880 76 14
+1920x1080 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 675 932 23 22
+1920x1080 N3yam10IconButtonE [Mute] 700 932 23 22
+1920x1080 N3yam10IconButtonE [Solo] 725 932 24 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 674 864 76 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 674 880 76 14
+1920x1080 N3yam10IconButtonE [Record arm: play this track from the MIDI input and record it] 761 932 23 22
+1920x1080 N3yam10IconButtonE [Mute] 786 932 23 22
+1920x1080 N3yam10IconButtonE [Solo] 811 932 24 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 760 864 76 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 760 880 76 14
+1920x1080 N3yam10IconButtonE [Record arm (track menu: record input, input monitoring)] 847 932 23 22
+1920x1080 N3yam10IconButtonE [Mute] 872 932 23 22
+1920x1080 N3yam10IconButtonE [Solo] 897 932 24 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 846 864 76 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 846 880 76 14
+1920x1080 N3yam10IconButtonE [Mute] 1822 914 45 22
+1920x1080 N3yam10IconButtonE [Solo] 1869 914 45 22
+1920x1080 N3yam10mixerparts13RouteSelectorE [Input of this channel (click to change)] 1821 846 94 14
+1920x1080 N3yam10mixerparts13RouteSelectorE [Output of this channel (click to see or change)] 1821 862 94 14
+1920x1080 N3yam17PanelToggleButtonE [Hide the editor panel (the Editor Bar stays; click Show to bring the panel back as it was)] 1852 740 62 22
+1920x1080 N3yam10IconButtonE [Full: show the editor in the whole arrangement area] 1798 740 24 22
+1920x1080 N3yam10IconButtonE [Open the editor panel in its own window] 1824 740 24 22

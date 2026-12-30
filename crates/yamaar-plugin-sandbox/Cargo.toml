@@ -1,0 +1,20 @@
+[package]
+name = "yamaar-plugin-sandbox"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# CP09c: the application's side of plug-in isolation: the worker protocol, the process client, the scan session, the persisted
+# scan list and the `yamaar-plugin-scan` command. Safe code only (the workspace `forbid(unsafe_code)` applies) and it must NOT
+# depend on `yamaar-plugin-host`: the application never links plug-in loading code (checked by `tests/dependency_guard.rs`).
+[lints]
+workspace = true
+
+[dependencies]
+yamaar-core = { path = "../yamaar-core" }
+yamaar-project = { path = "../yamaar-project" }
+
+[[bin]]
+name = "yamaar-plugin-scan"
+path = "src/bin/yamaar-plugin-scan.rs"

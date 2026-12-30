@@ -1,0 +1,26 @@
+[package]
+name = "yamaar-plugin-worker"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# The worker process of CP09c: the ONLY process that loads plug-in modules for scanning / validation. It depends on the host
+# (loads modules) and on the sandbox crate (protocol). The application, the UI and the engine do not depend on this package.
+# Not `workspace = true`: the stdout guard and the process-group kill are libc calls and need `unsafe` (only in `src/sys.rs`).
+[lints.rust]
+unsafe_code = "deny"
+[lints.clippy]
+needless_range_loop = "allow"
+if_same_then_else = "allow"
+neg_cmp_op_on_partial_ord = "allow"
+missing_transmute_annotations = "allow"
+
+[[bin]]
+name = "yamaar-plugin-worker"
+path = "src/main.rs"
+
+[dependencies]
+yamaar-plugin-host = { path = "../yamaar-plugin-host" }
+yamaar-plugin-sandbox = { path = "../yamaar-plugin-sandbox" }
+yamaar-shm = { path = "../yamaar-shm" }

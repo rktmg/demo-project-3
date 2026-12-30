@@ -1,0 +1,11 @@
+input frames=12000 channels=2
+sync_100_to_120 frames=10000 channels=2
+sync_140_to_90 frames=18667 channels=2
+pitch_up5 frames=12000 channels=2
+pitch_dn7_rev_fades frames=12000 channels=2
+warp_markers frames=15360 channels=2
+segments_sync_pitch frames=5236 channels=2
+resample_up frames=16538 channels=1
+resample_dn frames=9000 channels=1
+tempo ok=1 bpm=126.060000 first=0.155000000 conf=63.787682798
+map beatAt(0.25)=0.750000000000 beatAt(0.75)=1.850000000000 beatAt(1.4)=3.000000000000 assAt(1.0)=0.333333333333 assAt(3.0)=1.400000000000 outLen(100)=1.920000000000

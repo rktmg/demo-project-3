@@ -1,0 +1,19 @@
+[package]
+name = "yamaar-test-plugins"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+license.workspace = true
+
+# Test fixture only (never shipped): a VST3 module written for the hosting tests, like the original's `Tests/TestPlugins`.
+# It exports the C ABI a plug-in module must export, so it needs `unsafe`; no production crate depends on it.
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[lints.rust]
+unsafe_code = "allow"
+# `yamaar_variants`: the extra classes (split controller, broken plug-ins) a hosting test compiles in with `rustc --cfg`.
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(yamaar_variants)'] }
+[lints.clippy]
+missing_safety_doc = "allow"
+missing_transmute_annotations = "allow"

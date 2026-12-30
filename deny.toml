@@ -1,0 +1,27 @@
+# cargo-deny configuration (Campaign 11). The workspace has 24 first-party crates and no third-party crates.
+[graph]
+all-features = true
+
+[advisories]
+version = 2
+yanked = "deny"
+
+[licenses]
+version = 2
+# Every crate is a first-party, unpublished workspace member declaring `LicenseRef-Proprietary`; that is accepted explicitly
+# (no third-party license is allowed because none is present). The owner must still choose the real license (see
+# docs/CAMPAIGN_11/DEPENDENCY_LICENSE_REPORT.md).
+allow = ["LicenseRef-Proprietary"]
+confidence-threshold = 0.9
+
+[bans]
+multiple-versions = "deny"
+wildcards = "deny"
+# path dependencies between unpublished workspace crates carry no version by design
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = []
+allow-git = []

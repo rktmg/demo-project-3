@@ -1,0 +1,3 @@
+# Rendering code passes geometry + style explicitly (up to 11 arguments); complex tuple types appear in tests.
+too-many-arguments-threshold = 12
+type-complexity-threshold = 400

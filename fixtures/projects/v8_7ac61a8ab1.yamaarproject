@@ -1,0 +1,1410 @@
+{
+ "format": "YamAarStudioProject",
+ "version": 8,
+ "id": "recent-neon-skyline",
+ "name": "Neon Skyline",
+ "notes": "",
+ "modified": "2026-10-24T18:01:44.850+09:00",
+ "settings": {
+  "bpm": 124,
+  "sigNum": 4,
+  "sigDen": 4,
+  "loopOn": false,
+  "loopStart": 0,
+  "loopEnd": 16,
+  "playheadBeats": 0,
+  "pixelsPerBeat": 24,
+  "snapIndex": 3,
+  "noteSnapIndex": 5,
+  "clipInsertLength": 4,
+  "noteInsertLength": 0.5,
+  "automationRead": true,
+  "selectedTrackId": 4
+ },
+ "assets": [],
+ "tracks": [
+  {
+   "id": 1,
+   "name": "Drums",
+   "type": "folder",
+   "colour": 4294937149,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": false,
+   "volume": 1,
+   "pan": 0,
+   "height": 44,
+   "automation": [],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 2,
+   "name": "Kick",
+   "type": "audio",
+   "colour": 4294937149,
+   "parentId": 1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": true,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": false,
+   "volume": 1,
+   "pan": 0,
+   "height": 72,
+   "automation": [],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 3,
+   "name": "Snare & Hats",
+   "type": "audio",
+   "colour": 4294937149,
+   "parentId": 1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": false,
+   "volume": 1,
+   "pan": 0.15000000596046448,
+   "height": 72,
+   "automation": [],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 4,
+   "name": "Bass",
+   "type": "midi",
+   "colour": 4282306446,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": false,
+   "volume": 0.89999997615814209,
+   "pan": 0,
+   "height": 72,
+   "automation": [
+    {
+     "beat": 0,
+     "value": 0.60000002384185791,
+     "curve": "linear"
+    },
+    {
+     "beat": 16,
+     "value": 0.60000002384185791,
+     "curve": "linear"
+    },
+    {
+     "beat": 32,
+     "value": 0.89999997615814209,
+     "curve": "linear"
+    }
+   ],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 5,
+   "name": "Lead Synth",
+   "type": "midi",
+   "colour": 4291197149,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": true,
+   "volume": 1,
+   "pan": 0.25,
+   "height": 72,
+   "automation": [
+    {
+     "beat": 0,
+     "value": 0.30000001192092896,
+     "curve": "linear"
+    },
+    {
+     "beat": 8,
+     "value": 0.5,
+     "curve": "linear"
+    },
+    {
+     "beat": 16,
+     "value": 0.89999997615814209,
+     "curve": "linear"
+    },
+    {
+     "beat": 24,
+     "value": 0.40000000596046448,
+     "curve": "linear"
+    },
+    {
+     "beat": 40,
+     "value": 0.69999998807907104,
+     "curve": "linear"
+    }
+   ],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 6,
+   "name": "Pads",
+   "type": "midi",
+   "colour": 4283083007,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": false,
+   "volume": 0.69999998807907104,
+   "pan": -0.30000001192092896,
+   "height": 72,
+   "automation": [],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 7,
+   "name": "Vocals",
+   "type": "audio",
+   "colour": 4293943954,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": false,
+   "volume": 1.0499999523162842,
+   "pan": 0,
+   "height": 72,
+   "automation": [],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  },
+  {
+   "id": 8,
+   "name": "Master",
+   "type": "master",
+   "colour": 4280731354,
+   "parentId": -1,
+   "collapsed": false,
+   "minimized": false,
+   "mute": false,
+   "solo": false,
+   "armed": false,
+   "inputChannel": 0,
+   "inputStereo": false,
+   "monitorInput": false,
+   "showAutomation": false,
+   "volume": 1,
+   "pan": 0,
+   "height": 56,
+   "automation": [],
+   "panAutomation": [],
+   "automationLane": "volume",
+   "automationEffectId": -1,
+   "automationEffectParam": 0,
+   "automationSendId": -1,
+   "sends": [],
+   "effects": []
+  }
+ ],
+ "clips": [
+  {
+   "id": 1,
+   "trackId": 2,
+   "type": "audio",
+   "name": "Kick Loop",
+   "start": 0,
+   "length": 16,
+   "waveSeed": 3,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": []
+  },
+  {
+   "id": 2,
+   "trackId": 3,
+   "type": "audio",
+   "name": "Hats & Snare",
+   "start": 4,
+   "length": 12,
+   "waveSeed": 701,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 12,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": []
+  },
+  {
+   "id": 3,
+   "trackId": 2,
+   "type": "audio",
+   "name": "Kick Loop",
+   "start": 16,
+   "length": 16,
+   "waveSeed": 920,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": []
+  },
+  {
+   "id": 4,
+   "trackId": 3,
+   "type": "audio",
+   "name": "Hats & Snare",
+   "start": 20,
+   "length": 12,
+   "waveSeed": 530,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 12,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": []
+  },
+  {
+   "id": 5,
+   "trackId": 2,
+   "type": "audio",
+   "name": "Kick Loop",
+   "start": 32,
+   "length": 16,
+   "waveSeed": 412,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": []
+  },
+  {
+   "id": 6,
+   "trackId": 4,
+   "type": "midi",
+   "name": "Bassline",
+   "start": 0,
+   "length": 16,
+   "waveSeed": 549,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": [
+    {
+     "id": 1,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 0,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 2,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 1,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 3,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 1.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 4,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 2.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 5,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 3.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 6,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 4,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 7,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 8,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 5.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 9,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 6.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 10,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 7.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 11,
+     "pitch": 34,
+     "velocity": 104,
+     "start": 8,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 12,
+     "pitch": 34,
+     "velocity": 104,
+     "start": 9,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 13,
+     "pitch": 34,
+     "velocity": 90,
+     "start": 9.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 14,
+     "pitch": 34,
+     "velocity": 90,
+     "start": 10.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 15,
+     "pitch": 34,
+     "velocity": 90,
+     "start": 11.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 16,
+     "pitch": 39,
+     "velocity": 104,
+     "start": 12,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 17,
+     "pitch": 39,
+     "velocity": 104,
+     "start": 13,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 18,
+     "pitch": 39,
+     "velocity": 90,
+     "start": 13.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 19,
+     "pitch": 39,
+     "velocity": 90,
+     "start": 14.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 20,
+     "pitch": 39,
+     "velocity": 90,
+     "start": 15.5,
+     "length": 0.40000000000000002
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "trackId": 4,
+   "type": "midi",
+   "name": "Bassline",
+   "start": 16,
+   "length": 16,
+   "waveSeed": 236,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": [
+    {
+     "id": 1,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 0,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 2,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 1,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 3,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 1.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 4,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 2.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 5,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 3.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 6,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 4,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 7,
+     "pitch": 36,
+     "velocity": 104,
+     "start": 5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 8,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 5.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 9,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 6.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 10,
+     "pitch": 36,
+     "velocity": 90,
+     "start": 7.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 11,
+     "pitch": 34,
+     "velocity": 104,
+     "start": 8,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 12,
+     "pitch": 34,
+     "velocity": 104,
+     "start": 9,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 13,
+     "pitch": 34,
+     "velocity": 90,
+     "start": 9.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 14,
+     "pitch": 34,
+     "velocity": 90,
+     "start": 10.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 15,
+     "pitch": 34,
+     "velocity": 90,
+     "start": 11.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 16,
+     "pitch": 39,
+     "velocity": 104,
+     "start": 12,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 17,
+     "pitch": 39,
+     "velocity": 104,
+     "start": 13,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 18,
+     "pitch": 39,
+     "velocity": 90,
+     "start": 13.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 19,
+     "pitch": 39,
+     "velocity": 90,
+     "start": 14.5,
+     "length": 0.40000000000000002
+    },
+    {
+     "id": 20,
+     "pitch": 39,
+     "velocity": 90,
+     "start": 15.5,
+     "length": 0.40000000000000002
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "trackId": 5,
+   "type": "midi",
+   "name": "Arp Lead",
+   "start": 8,
+   "length": 16,
+   "waveSeed": 729,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": [
+    {
+     "id": 21,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 0,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 22,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 0.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 23,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 1,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 24,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 1.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 25,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 2,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 26,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 2.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 27,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 3,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 28,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 3.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 29,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 4,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 30,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 4.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 31,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 32,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 5.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 33,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 6,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 34,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 6.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 35,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 7,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 36,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 7.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 37,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 8,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 38,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 8.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 39,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 9,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 40,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 9.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 41,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 10,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 42,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 10.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 43,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 11,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 44,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 11.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 45,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 12,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 46,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 12.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 47,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 13,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 48,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 13.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 49,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 14,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 50,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 14.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 51,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 15,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 52,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 15.5,
+     "length": 0.45000000000000001
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "trackId": 5,
+   "type": "midi",
+   "name": "Arp Lead",
+   "start": 40,
+   "length": 16,
+   "waveSeed": 977,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": [
+    {
+     "id": 53,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 0,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 54,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 0.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 55,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 1,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 56,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 1.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 57,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 2,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 58,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 2.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 59,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 3,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 60,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 3.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 61,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 4,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 62,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 4.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 63,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 64,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 5.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 65,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 6,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 66,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 6.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 67,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 7,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 68,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 7.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 69,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 8,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 70,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 8.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 71,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 9,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 72,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 9.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 73,
+     "pitch": 60,
+     "velocity": 80,
+     "start": 10,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 74,
+     "pitch": 64,
+     "velocity": 89,
+     "start": 10.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 75,
+     "pitch": 67,
+     "velocity": 98,
+     "start": 11,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 76,
+     "pitch": 71,
+     "velocity": 107,
+     "start": 11.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 77,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 12,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 78,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 12.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 79,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 13,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 80,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 13.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 81,
+     "pitch": 72,
+     "velocity": 80,
+     "start": 14,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 82,
+     "pitch": 76,
+     "velocity": 89,
+     "start": 14.5,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 83,
+     "pitch": 79,
+     "velocity": 98,
+     "start": 15,
+     "length": 0.45000000000000001
+    },
+    {
+     "id": 84,
+     "pitch": 83,
+     "velocity": 107,
+     "start": 15.5,
+     "length": 0.45000000000000001
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "trackId": 6,
+   "type": "midi",
+   "name": "Pad Chords",
+   "start": 0,
+   "length": 16,
+   "waveSeed": 427,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": [
+    {
+     "id": 85,
+     "pitch": 57,
+     "velocity": 78,
+     "start": 0,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 86,
+     "pitch": 60,
+     "velocity": 78,
+     "start": 0,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 87,
+     "pitch": 64,
+     "velocity": 78,
+     "start": 0,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 88,
+     "pitch": 55,
+     "velocity": 78,
+     "start": 4,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 89,
+     "pitch": 59,
+     "velocity": 78,
+     "start": 4,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 90,
+     "pitch": 62,
+     "velocity": 78,
+     "start": 4,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 91,
+     "pitch": 53,
+     "velocity": 78,
+     "start": 8,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 92,
+     "pitch": 57,
+     "velocity": 78,
+     "start": 8,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 93,
+     "pitch": 60,
+     "velocity": 78,
+     "start": 8,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 94,
+     "pitch": 55,
+     "velocity": 78,
+     "start": 12,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 95,
+     "pitch": 59,
+     "velocity": 78,
+     "start": 12,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 96,
+     "pitch": 62,
+     "velocity": 78,
+     "start": 12,
+     "length": 3.8999999999999999
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "trackId": 6,
+   "type": "midi",
+   "name": "Pad Chords",
+   "start": 16,
+   "length": 16,
+   "waveSeed": 971,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": [
+    {
+     "id": 97,
+     "pitch": 57,
+     "velocity": 78,
+     "start": 0,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 98,
+     "pitch": 60,
+     "velocity": 78,
+     "start": 0,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 99,
+     "pitch": 64,
+     "velocity": 78,
+     "start": 0,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 100,
+     "pitch": 55,
+     "velocity": 78,
+     "start": 4,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 101,
+     "pitch": 59,
+     "velocity": 78,
+     "start": 4,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 102,
+     "pitch": 62,
+     "velocity": 78,
+     "start": 4,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 103,
+     "pitch": 53,
+     "velocity": 78,
+     "start": 8,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 104,
+     "pitch": 57,
+     "velocity": 78,
+     "start": 8,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 105,
+     "pitch": 60,
+     "velocity": 78,
+     "start": 8,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 106,
+     "pitch": 55,
+     "velocity": 78,
+     "start": 12,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 107,
+     "pitch": 59,
+     "velocity": 78,
+     "start": 12,
+     "length": 3.8999999999999999
+    },
+    {
+     "id": 108,
+     "pitch": 62,
+     "velocity": 78,
+     "start": 12,
+     "length": 3.8999999999999999
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "trackId": 7,
+   "type": "audio",
+   "name": "Verse Vox",
+   "start": 16,
+   "length": 16,
+   "waveSeed": 32,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": []
+  },
+  {
+   "id": 13,
+   "trackId": 7,
+   "type": "audio",
+   "name": "Hook Vox",
+   "start": 32,
+   "length": 16,
+   "waveSeed": 634,
+   "reversed": false,
+   "stretched": false,
+   "sourceLength": 16,
+   "assetId": "",
+   "sourceOffsetSeconds": 0,
+   "autoBaseLength": 0,
+   "autoLength": 0,
+   "notes": []
+  }
+ ]
+}
